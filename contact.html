@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Menya Ruman Ramen</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="images/logo.svg" alt="Menya Ruman Ramen Logo">
+      </a>
+      <ul id="navigation">
+        <li class=""><a href="index.html">Home</a></li>
+        <li class=""><a href="product.html">Ramen Menu</a></li>
+        <li class=""><a href="about.html">Our Broth</a></li>
+        <li class=""><a href="blog.html">Chef's Journal</a></li>
+        <li class="selected"><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="body" class="container">
+    
+    <h2 class="section-heading">Visit Menya Ruman &amp; Reserve a Seat</h2>
+    <div class="panel-card">
+      <p style="margin-bottom:10px;"><strong>Shop Name:</strong> Menya Ruman Ramen</p>
+      <p style="margin-bottom:10px;"><strong>Location:</strong> 3 Minutes Walk from Station North Exit, Kawagoe, Saitama, Japan</p>
+      <p style="margin-bottom:18px;"><strong>Opening Hours:</strong> Daily 11:00 AM – 11:00 PM (Last Order 10:30 PM)</p>
+      <form onsubmit="handleReservationSubmit(event)">
+        <div class="form-row">
+          <label for="guest-name">Your Name</label>
+          <input type="text" id="guest-name" required placeholder="Enter your full name">
+        </div>
+        <div class="form-row">
+          <label for="guest-email">Email Address</label>
+          <input type="email" id="guest-email" required placeholder="guest@example.com">
+        </div>
+        <div class="form-row">
+          <label for="guest-count">Party Size</label>
+          <select id="guest-count">
+            <option value="1 Guest (Counter)">1 Guest (Counter)</option>
+            <option value="2 Guests (Counter)">2 Guests (Counter)</option>
+            <option value="4 Guests (Table Booth)">4 Guests (Table Booth)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="notes">Special Requests</label>
+          <textarea id="notes" rows="3" placeholder="Noodle firmness preference, spice level, or arrival time..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Confirm Reservation</button>
+        <p id="reservation-status" style="margin-top:12px; font-weight:700;"></p>
+      </form>
+    </div>
+
+  </div>
+
+  <div id="footer">
+    <div class="container">
+      <p><strong>Student ID:</strong> 24319057 | <strong>Name:</strong> Ruman Saidul Islam</p>
+      <p>Original Template Reference: <a href="https://freewebsitetemplates.com/forums/threads/puppy-website-template.20646/" target="_blank" rel="noopener">Free Website Templates — Puppy Website Template Base</a></p>
+      <p>&copy; 2026 Menya Ruman Ramen Shop. All Rights Reserved.</p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

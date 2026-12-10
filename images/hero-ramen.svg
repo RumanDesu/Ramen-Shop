@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360">
+  <defs>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#292524"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" rx="12" fill="url(#heroGrad)"/>
+  <circle cx="770" cy="180" r="130" fill="#dc2626" opacity="0.18"/>
+  <path d="M680 195 Q770 285 860 195 Z" fill="#f59e0b"/>
+  <rect x="675" y="183" width="190" height="14" rx="5" fill="#fef3c7"/>
+  <line x1="690" y1="150" x2="845" y2="128" stroke="#fde68a" stroke-width="6" stroke-linecap="round"/>
+  <line x1="690" y1="166" x2="845" y2="146" stroke="#fde68a" stroke-width="6" stroke-linecap="round"/>
+  <text x="60" y="115" fill="#f59e0b" font-family="Arial, sans-serif" font-size="20" font-weight="bold" letter-spacing="3">AUTHENTIC JAPANESE NOODLE HOUSE</text>
+  <text x="60" y="175" fill="#ffffff" font-family="Arial, sans-serif" font-size="46" font-weight="bold">MENYA RUMAN RAMEN</text>
+  <text x="60" y="222" fill="#e7e5e4" font-family="Arial, sans-serif" font-size="18">18-hour simmered signature broths, hand-cut noodles, and fire-seared toppings.</text>
+  <rect x="60" y="255" width="190" height="44" rx="6" fill="#dc2626"/>
+  <text x="155" y="283" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="bold">EXPLORE MENU</text>
+</svg>

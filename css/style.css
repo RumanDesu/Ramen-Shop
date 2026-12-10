@@ -1,0 +1,224 @@
+/* Custom Stylesheet for Menya Ruman Ramen Shop
+   Customized by Ruman Saidul Islam (ID: 24319057) */
+
+:root {
+  --bg-dark: #18181b;
+  --bg-card: #27272a;
+  --accent-red: #dc2626;
+  --accent-gold: #f59e0b;
+  --text-light: #fafafa;
+  --text-muted: #d4d4d8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+#header {
+  background-color: #09090b;
+  border-bottom: 3px solid var(--accent-red);
+  padding: 16px 0;
+}
+
+.container {
+  width: 92%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand-link img {
+  height: 48px;
+  width: auto;
+}
+
+#navigation {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+#navigation li a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#navigation li.selected a,
+#navigation li a:hover {
+  background-color: var(--accent-red);
+  color: #ffffff;
+}
+
+.welcome-banner {
+  background: linear-gradient(90deg, #27272a, #3f3f46);
+  border-left: 5px solid var(--accent-gold);
+  color: var(--accent-gold);
+  padding: 14px 20px;
+  margin: 22px 0;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.hero-section {
+  margin: 20px 0 30px;
+  text-align: center;
+}
+
+.hero-section img {
+  width: 100%;
+  max-width: 960px;
+  border-radius: 12px;
+  border: 2px solid #3f3f46;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+}
+
+.section-heading {
+  font-size: 1.75rem;
+  color: var(--accent-gold);
+  border-bottom: 2px solid #3f3f46;
+  padding-bottom: 8px;
+  margin: 28px 0 18px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  margin-bottom: 32px;
+}
+
+.menu-card {
+  background-color: var(--bg-card);
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+  padding: 16px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-gold);
+}
+
+.menu-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.menu-card h3 {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.menu-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.price-tag {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  margin-bottom: 12px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--accent-red);
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.btn-primary:hover {
+  background-color: #b91c1c;
+}
+
+.panel-card {
+  background-color: var(--bg-card);
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 28px;
+}
+
+.form-row {
+  margin-bottom: 15px;
+}
+
+.form-row label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #52525b;
+  background-color: #18181b;
+  color: #ffffff;
+}
+
+#footer {
+  background-color: #09090b;
+  border-top: 2px solid #3f3f46;
+  padding: 26px 0;
+  margin-top: 42px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+#footer p {
+  margin-bottom: 6px;
+}
+
+#footer a {
+  color: var(--accent-gold);
+  text-decoration: none;
+}
+
+#footer a:hover {
+  text-decoration: underline;
+}

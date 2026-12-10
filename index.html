@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Menya Ruman Ramen</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="images/logo.svg" alt="Menya Ruman Ramen Logo">
+      </a>
+      <ul id="navigation">
+        <li class="selected"><a href="index.html">Home</a></li>
+        <li class=""><a href="product.html">Ramen Menu</a></li>
+        <li class=""><a href="about.html">Our Broth</a></li>
+        <li class=""><a href="blog.html">Chef's Journal</a></li>
+        <li class=""><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="body" class="container">
+    
+    <div id="index-welcome" class="welcome-banner"></div>
+
+    <div class="hero-section">
+      <img src="images/hero-ramen.svg" alt="Menya Ruman Ramen Signature Bowl">
+    </div>
+
+    <h2 class="section-heading">Signature Bowls &amp; Noodle Customizer</h2>
+    <div class="panel-card" style="margin-bottom:20px;">
+      <label for="noodle-katasa" style="font-weight:700; margin-right:10px;">Choose Noodle Firmness (Katasa):</label>
+      <select id="noodle-katasa" style="padding:8px 12px; border-radius:6px; background:#18181b; color:#fff; border:1px solid #52525b;">
+        <option value="Bari-Kata (Extra Firm)">Bari-Kata (Extra Firm)</option>
+        <option value="Katame (Firm)">Katame (Firm)</option>
+        <option value="Futsu (Regular)" selected>Futsu (Regular)</option>
+        <option value="Yawame (Soft)">Yawame (Soft)</option>
+      </select>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="images/tonkotsu.svg" alt="Ruman Rich Tonkotsu Ramen">
+        <h3>Ruman Rich Tonkotsu</h3>
+        <p>Creamy 18-hour simmered broth with marinated ajitama egg, bamboo shoots, and scallions.</p>
+        <div class="price-tag">¥980</div>
+        <button class="btn-primary" onclick="addBowlToTicket('Ruman Rich Tonkotsu', 980)">Add to Meal Ticket</button>
+      </div>
+      <div class="menu-card">
+        <img src="images/miso.svg" alt="Hokkaido Spicy Red Miso Ramen">
+        <h3>Hokkaido Spicy Red Miso</h3>
+        <p>Aged red miso tare blended with roasted garlic oil, sweet butter corn, and house chili paste.</p>
+        <div class="price-tag">¥1,050</div>
+        <button class="btn-primary" onclick="addBowlToTicket('Hokkaido Spicy Red Miso', 1050)">Add to Meal Ticket</button>
+      </div>
+      <div class="menu-card">
+        <img src="images/shoyu.svg" alt="Tokyo Classic Shoyu Ramen">
+        <h3>Tokyo Classic Shoyu</h3>
+        <p>Aromatic double-soup brewed with chicken, kelp, and dark aged soy sauce over wavy noodles.</p>
+        <div class="price-tag">¥920</div>
+        <button class="btn-primary" onclick="addBowlToTicket('Tokyo Classic Shoyu', 920)">Add to Meal Ticket</button>
+      </div>
+    </div>
+
+    <div class="panel-card">
+      <h2 class="section-heading" style="margin-top:0;">Digital Kenbaiki (Meal Ticket Estimator)</h2>
+      <ul id="ticket-items" style="margin-left:20px; margin-bottom:14px;">
+        <li>Your meal ticket is currently empty. Select a ramen bowl above!</li>
+      </ul>
+      <p id="ticket-total" style="font-weight:700; color:#f59e0b; margin-bottom:14px;">Total Meal Ticket: ¥0 (Tax Included)</p>
+      <button class="btn-primary" style="background-color:#52525b;" onclick="resetMealTicket()">Reset Ticket</button>
+    </div>
+
+  </div>
+
+  <div id="footer">
+    <div class="container">
+      <p><strong>Student ID:</strong> 24319057 | <strong>Name:</strong> Ruman Saidul Islam</p>
+      <p>Original Template Reference: <a href="https://freewebsitetemplates.com/forums/threads/puppy-website-template.20646/" target="_blank" rel="noopener">Free Website Templates — Puppy Website Template Base</a></p>
+      <p>&copy; 2026 Menya Ruman Ramen Shop. All Rights Reserved.</p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
